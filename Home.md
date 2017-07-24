@@ -14,3 +14,5 @@ The big picture ideas we have for the final product:
 * Having more languages to choose from
 * Replacing the Java API code with our own
 * Being able to speak in a foreign language to have an english translation spoken back
+
+-Clayton Meyer, Stuart Ryan
