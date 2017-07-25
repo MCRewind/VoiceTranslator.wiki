@@ -1,4 +1,4 @@
-Hello again! and Welcome to the VoiceTranslator Wiki!
+Hello again and Welcome to the VoiceTranslator Wiki!
 
 During day-2, we worked on finishing the prototype for our translator.
 We accomplished this by:
