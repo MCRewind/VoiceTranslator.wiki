@@ -10,4 +10,4 @@ We accomplished this by:
 
 Going into the coming days and weeks, our main goals will stay relatively the same. We want to have more options for languages to choose from so as to allow for a larger user base. We also want to make it so that a user can speak in a language that is not English and be able to translate it into any of the other languages we may host.
 
-- Clayton and Stuart
+-Clayton and Stuart
